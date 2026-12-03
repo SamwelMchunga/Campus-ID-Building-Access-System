@@ -9,7 +9,7 @@ A MySQL classroom project by Samwel Mchunga modeling campus cardholders, ID card
 - Reports for building activity, denied scans, and current building permissions.
 - [Project document](docs/Campus%20ID%20Building%20Access%20System%201.docx) covering business rules, normalization, SQL, and report design.
 
-![Campus ID Building Access System — Lucidchart ERD](docs/campus-access-erd.png)
+![Campus ID Building Access System — Lucidchart ERD](docs/campus-access-lucidchart-erd.png)
 
 ## Run in MySQL Workbench
 
