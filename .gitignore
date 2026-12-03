@@ -1,0 +1,13 @@
+# Local credentials, editor files, and generated working material
+.env
+.env.*
+!.env.example
+.my.cnf
+.mylogin.cnf
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/

@@ -1,0 +1,68 @@
+[
+  {
+    "test": "Duplicate email",
+    "passed": true,
+    "expected_error": 1062,
+    "output": "ERROR 1062 (23000) at line 1: Duplicate entry 'amina.cole@campus.example' for key 'cardholders.CampusEmail'"
+  },
+  {
+    "test": "Invalid role",
+    "passed": true,
+    "expected_error": 3819,
+    "output": "ERROR 3819 (HY000) at line 1: Check constraint 'ck_role' is violated."
+  },
+  {
+    "test": "Missing cardholder",
+    "passed": true,
+    "expected_error": 1452,
+    "output": "ERROR 1452 (23000) at line 1: Cannot add or update a child row: a foreign key constraint fails (`campus_access_class_project`.`id_cards`, CONSTRAINT `fk_card_person` FOREIGN KEY (`CardholderID`) REFERENCES `cardholders` (`CardholderID`) ON DELETE RESTRICT ON UPDATE RESTRICT)"
+  },
+  {
+    "test": "Second active card",
+    "passed": true,
+    "expected_error": 1062,
+    "output": "ERROR 1062 (23000) at line 1: Duplicate entry '1' for key 'id_cards.uq_one_active_card'"
+  },
+  {
+    "test": "Reactivate old card",
+    "passed": true,
+    "expected_error": 1062,
+    "output": "ERROR 1062 (23000) at line 1: Duplicate entry '1' for key 'id_cards.uq_one_active_card'"
+  },
+  {
+    "test": "Invalid card dates",
+    "passed": true,
+    "expected_error": 3819,
+    "output": "ERROR 3819 (HY000) at line 1: Check constraint 'ck_card_dates' is violated."
+  },
+  {
+    "test": "Invalid permission dates",
+    "passed": true,
+    "expected_error": 3819,
+    "output": "ERROR 3819 (HY000) at line 1: Check constraint 'ck_permission_dates' is violated."
+  },
+  {
+    "test": "Missing building",
+    "passed": true,
+    "expected_error": 1452,
+    "output": "ERROR 1452 (23000) at line 1: Cannot add or update a child row: a foreign key constraint fails (`campus_access_class_project`.`access_permissions`, CONSTRAINT `fk_permission_building` FOREIGN KEY (`BuildingID`) REFERENCES `buildings` (`BuildingID`) ON DELETE RESTRICT ON UPDATE RESTRICT)"
+  },
+  {
+    "test": "Denied without reason",
+    "passed": true,
+    "expected_error": 3819,
+    "output": "ERROR 3819 (HY000) at line 1: Check constraint 'ck_log_result' is violated."
+  },
+  {
+    "test": "Granted unknown card",
+    "passed": true,
+    "expected_error": 3819,
+    "output": "ERROR 3819 (HY000) at line 1: Check constraint 'ck_log_result' is violated."
+  },
+  {
+    "test": "Additional inactive card allowed",
+    "passed": true,
+    "expected_error": 0,
+    "output": ""
+  }
+]
