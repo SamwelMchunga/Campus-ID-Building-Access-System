@@ -9,7 +9,7 @@ A MySQL classroom project by Samwel Mchunga modeling campus cardholders, ID card
 - Reports for building activity, denied scans, and current building permissions.
 - [Project document](docs/Campus%20ID%20Building%20Access%20System%201.docx) covering business rules, normalization, SQL, and report design.
 
-![Database relationship diagram](docs/campus-access-erd.png)
+![Campus ID Building Access System — Lucidchart ERD](docs/campus-access-erd.png)
 
 ## Run in MySQL Workbench
 
@@ -33,4 +33,4 @@ This is a database demonstration, not a deployed door-access application. Sample
 
 The database enforces record structure and relationships. A future application must verify scanned credentials and effective permissions, restrict staff access, and record decisions. Logs are not immutable, and overlapping permission windows are allowed.
 
-The original project document is preserved as supplied. Its embedded SQL uses `Student Center` and directional campus locations; the standalone setup uses `Student Union` and `McNichols Campus`. Some retained screenshots reflect earlier building labels. Use the standalone SQL and revised ERD as the runnable schema reference. The detailed reports are extracted from the document's Project Part 5.
+The project document includes the same Lucidchart ERD shown above. Its embedded SQL uses `Student Center` and directional campus locations; the standalone setup uses `Student Union` and `McNichols Campus`. Some retained screenshots reflect earlier building labels. Use the standalone SQL as the runnable schema reference and the Lucidchart ERD above as the relationship diagram. The detailed reports are extracted from the document's Project Part 5.
